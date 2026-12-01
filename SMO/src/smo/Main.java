@@ -49,7 +49,7 @@ public class Main {
             cmd = cmd.toLowerCase();
             if (cmd.equals("q")) return;
             if (cmd.equals("a")) {
-                while (!sim.isFinished()) sim.step();
+                while (!sim.isFinished()) ConsolePrinter.printStep(sim.step());
                 break;
             }
             ConsolePrinter.printStep(sim.step());
